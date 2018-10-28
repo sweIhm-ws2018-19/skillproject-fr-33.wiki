@@ -1,2 +1,3 @@
-[Lösung](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/tree/master/UML) für Aufgabe 4 und 5 von Blatt 1
+[Lösung](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/tree/master/UML) Blatt 1
 
+[Lösung](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/tree/master/UML/Blatt2) Blatt 2
