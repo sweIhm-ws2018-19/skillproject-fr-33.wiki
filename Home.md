@@ -7,3 +7,4 @@
 ## Aufgabe 3
 ![Aufgabe3](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/blob/master/UML/Blatt2/Blatt2Aufgabe3.PNG)
 ## Aufgabe 4
+![Aufgabe4](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/blob/master/UML/Blatt2/Blatt2Aufgabe4(2).png)
