@@ -3,7 +3,7 @@
 ## Aufgabe 2
 War optional.
 ## Aufgabe 3
-![Aufgabe3](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/blob/Übung/UML/Blatt2/Aufgabe_3.PNG)
+![Aufgabe3](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/blob/Übung/UML/Blatt2/Aufgabe_3.png)
 ## Aufgabe 4
 ![Aufgabe4](https://github.com/sweIhm-ws2018-19/skillproject-fr-33/blob/Übung/UML/Blatt2/Aufgabe_4.png)
 ## Aufgabe 5
