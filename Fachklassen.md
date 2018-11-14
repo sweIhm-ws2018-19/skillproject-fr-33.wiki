@@ -1,0 +1,1 @@
+![Diagramm](Sprint0_Aufgabe7_Fachklassenmodell.png)
