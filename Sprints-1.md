@@ -4,5 +4,5 @@
 
 * Die verwendeten User Stories (Backlog) sind Antwortmöglichkeiten, Quiz starten (spielen) und Read Questions von CSV (Datenbank).
 
-![Diagramm](FachklassenSprint1.png)
-![Diagramm](FlussdiagrammSprint1.png)
+![Fachklassen-Diagramm](FachklassenSprint1.png)
+![Fluss-Diagramm](FlussdiagrammSprint1.png)
