@@ -1,0 +1,2 @@
+Das Ziel des ersten Sprints ist ein funktionierender Prototyp der Skill, der in der Lage sein soll eine Quizrunde zu starten. 
+Hierzu brauchen wir einen csv-Reader mit dem wir unsere Datenbank auslesen, die nötigen Handler/Intents um ein Quiz zu starten, sowie die Klassen Answer, Player, Question/Round und Region (letzteres für spätere Implimentierung des GPS-abhängigen Quizes). 
