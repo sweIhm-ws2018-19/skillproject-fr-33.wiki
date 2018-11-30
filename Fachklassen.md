@@ -1,4 +1,5 @@
 Sprint 0 Fachklassen:
 ![Diagramm](Sprint0_Aufgabe7_Fachklassenmodell.png)
+
 Sprint 1 Fachklassen:
-![Diagramm](FachklassenmodellSprint1.png)
+![Diagramm](FachklassenSprint1.png)
