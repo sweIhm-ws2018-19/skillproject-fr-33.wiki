@@ -99,5 +99,8 @@ Alexa soll folgende Sprachausgaben machen (und damit auf welche Eingaben reagier
 
 Nochmal, wer ist dran, welche Antworten gibt es?
 
+(wenn der Befehl "wiederhole" gegeben wird ohne bereits gestellte Frage)
+> Ich habe nichts das ich im Moment wiederholen kann."
+
 -> die Frage mitsamt aller Antworten wird erneut ausgegeben.
 -> zusätzlichen Äußerungen?
