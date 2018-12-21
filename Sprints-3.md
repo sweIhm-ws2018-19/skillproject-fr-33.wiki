@@ -1,1 +1,3 @@
 Das Ziel des 3. Sprints wird es sein Bugs zu beheben, die GPS-Ortung hinzuzufügen und die Skill-Intents so umzustrukturieren, dass Handler nur noch an den richtigen Stellen aufgerufen werden. Zusätzlich soll die Interaktion mit OnToury leichter werden, durch hinzufügen von neuen Handlern, die z.B. die Antwort erkennt (anstelle von a, b und c) abhängig von der gestellten Frage und Antwortmöglichkeiten.
+
+![Fluss-Diagramm](FlussdiagrammSprint3.png)
