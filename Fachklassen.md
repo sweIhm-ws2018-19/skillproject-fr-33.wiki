@@ -6,3 +6,6 @@
 
 ## Sprint 2 Fachklassen:
 ![Diagramm](FachklassenSprint2.png)
+
+## Sprint 3 Fachklassen:
+![Diagramm](FachklassenSprint3.png)
